@@ -1,0 +1,7 @@
+{
+  "name": "Transcritor de Áudio",
+  "description": "Aplicativo em branco preparado para transcrição de áudio usando a API do Google Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
